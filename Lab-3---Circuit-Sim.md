@@ -2,26 +2,33 @@
 
 # By: James "Jimmy" Morelli
 # Summary
+
 The lab goal for Lab 3 was to learn how to use the PartSim circuit simulation software and to compare the results from the simulation to the real-life values.
 # Materials
+
 * Laptop with PartSim
 * Breadboard
 * Voltage Source
 * Various Resistors
-* DMM
 # Assembly Procedures
-Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-1. This is step 1.
-2. This is step 2.
-3. This is step 3.
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+
+![](https://github.com/jimmy-c-mo/BAE305_Sp19_Lab3/blob/master/PictureForPart1.JPG)
+
+Just like part 1, build this circuit on the breadboard and in PartSim.
+![](https://github.com/jimmy-c-mo/BAE305_Sp19_Lab3/blob/master/PictureForPart2.JPG)
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+
+PartSim software and DMM.
 # Test Procedures
-How did you test the system to get your results
+
+Testing is the same for both parts 1 and 2.
+For both simulation and real life:
+* Measure voltage drop across resistor. 
+* Measure current in each part of system.
 # Test Results
-What are your results?
+
+![](https://github.com/jimmy-c-mo/BAE305_Sp19_Lab3/blob/master/Graphs.JPG)
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+
+The data confirms two things: 1) The PartSim software accurately calculates the voltage drop and current in each resistor. And 2) The resistors and voltage sources we use in lab are working as they should, with reasonable tolerance.
+For Part 2, the reason why voltage varies between the branches is because voltage splits between branches in parallel, with the weight of voltage going to each branch depending on which has the greater resistance. 
